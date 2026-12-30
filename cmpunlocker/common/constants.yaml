@@ -104,6 +104,22 @@ feature_unlocks:
     addr:  0x00088088
     value: 0x00000005
     note: "DEPRECATED: Correct addr 0x00088088 but needs 24-reg sequence. Use pcie_gen4_unlock.sh"
+  nvlink_enable:
+    addr:  0x0088000C
+    value: 0x00000001
+    note: "NVLink enable (community guess, NOT verified)"
+  arc_mutex:
+    addr:  0x001180F8
+    value: 0x17100000
+    note: "ARC mutex top-nibble unlock (community guess, NOT verified)"
+  ecc_enable:
+    addr:  0x00100110
+    value: 0x00000001
+    note: "ECC enable (community guess, NOT verified)"
+  ecc_scrub:
+    addr:  0x00100114
+    value: 0x00000010
+    note: "ECC scrub interval (community guess, NOT verified)"
 
 # PLM (Platform Lock Manager) registers - 11 registers must be opened.
 # CRITICAL: Use firmware-actual values - firmware has protection bits set in some registers.
